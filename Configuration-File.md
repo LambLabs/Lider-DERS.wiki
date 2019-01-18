@@ -1,10 +1,15 @@
 ## General Parameters
 
 General section specifies 
-* Resolution of the views
-* Start frame
-* Total numer of frames
-* Camera parameter filename
+* `SourceWidth` and `SourceHeight` \
+   Resolution of the input videos
+* `StratFrame` \
+   Frame for which depth estimation will be start from
+* `TotalNumberOfFrames` \
+   Specifies how many frames should be processed and how many depth maps frames will be estimated
+* `FileCameraParameter`\
+   Path and filename of the camera parameter file.
+
 
 Example general section of the configuration file
 
