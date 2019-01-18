@@ -1,4 +1,4 @@
-# General Parameters
+## General Parameters
 
 Resolution of the views
 
