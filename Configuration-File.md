@@ -1,6 +1,13 @@
 ## General Parameters
 
-Resolution of the views
+General section specifies 
+* Resolution of the views
+* Start frame
+* Total numer of frames
+* Camera parameter filename
+
+Example general section of the configuration file
+
     #=============== GENERAL PARAMETERS ================
     SourceWidth            1920
     SourceHeight           1080
