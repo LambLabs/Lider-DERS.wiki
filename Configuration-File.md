@@ -1,14 +1,13 @@
 ## General Parameters
 
 Resolution of the views
-
-`#=============== GENERAL PARAMETERS ================`
-`SourceWidth            1920 `
-`SourceHeight           1080 `
-``
-`StartFrame             160`
-`TotalNumberOfFrames    1`
-``
-`FileCameraParameter    Calib_Param_Kermit.txt`
-
-`DepthType              0 		# 0...from camera, 1...from world origin`
+    #=============== GENERAL PARAMETERS ================
+    SourceWidth            1920
+    SourceHeight           1080
+    
+    StartFrame             160
+    TotalNumberOfFrames    1
+    
+    FileCameraParameter    Calib_Param_Kermit.txt
+    
+    DepthType              0 		# 0...from camera, 1...from world origin
