@@ -2,9 +2,9 @@
 
 General section specifies 
 * `SourceWidth` and `SourceHeight` \
-   Resolution of the input videos
+   Resolution of the input videos in pixels
 * `StratFrame` \
-   Frame for which depth estimation will be start from
+   Frame from which depth estimation will be start
 * `TotalNumberOfFrames` \
    Specifies how many frames should be processed and how many depth maps frames will be estimated
 * `FileCameraParameter`\
