@@ -1,0 +1,1 @@
+Camera parametr file constans intrinsic and extrinsig camera matricess of a pin hole camera model.  
