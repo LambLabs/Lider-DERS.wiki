@@ -1,3 +1,5 @@
+Configuration file is composed of several sections
+
 ## General Parameters
 
 General section specifies 
@@ -26,16 +28,15 @@ Example general section of the configuration file
 
 ## Camera Configuration
 
-General section specifies 
-* `SourceWidth` and `SourceHeight` \
-   Resolution of the input videos in pixels
-* `StratFrame` \
-   Frame from which depth estimation will be start
-* `TotalNumberOfFrames` \
-   Specifies how many frames should be processed and how many depth maps frames will be estimated
-* `FileCameraParameter`\
-   Path and filename of the [[camera parameter file|camera parameter file]].
-
+Camea configuration section specifies 
+* `NumberOfInputViews` \
+   Number of input views used for depth estimation
+* `NumberOfOutputDepths` \
+   Number of output depth maps to be estimated based on input views
+* `InputCameraName0` .. `InputCameraName<N>` \
+   Camera parameter name from those specified in used [[camera parameter file|camera parameter file]] 
+* `OutputCameraName0` .. `OutputCameraName<N>` \
+   Camera parameter name from those specified in used [[camera parameter file|camera parameter file]]
 
 Example camera configuration section of the configuration file
 
