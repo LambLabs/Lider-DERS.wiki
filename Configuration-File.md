@@ -34,9 +34,11 @@ Camea configuration section specifies
 * `NumberOfOutputDepths` \
    Number of output depth maps to be estimated based on input views
 * `InputCameraName0` .. `InputCameraName<N>` \
-   Camera parameter name from those specified in used [[camera parameter file|camera parameter file]] 
+   Camera parameter name associated with view input file 0,1 up to N from those specified in used [[camera parameter file|camera parameter file]] 
 * `OutputCameraName0` .. `OutputCameraName<N>` \
-   Camera parameter name from those specified in used [[camera parameter file|camera parameter file]]
+   Camera parameter name associated with view depth map to be estimated from those specified in used [[camera parameter file|camera parameter file]]
+
+Lider-DERS uses `OutputCameraName<N>` parameter to indicated with depth maps to estimated based on all InputCamera 
 
 Example camera configuration section of the configuration file
 
