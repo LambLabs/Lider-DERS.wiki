@@ -1,6 +1,8 @@
 Camera parameters file constans of intrinsic and extrinsig camera matricess of a pin hole camera model. 
 Camera parameters shall be specified as rotation matrix R, translation vector t, intrinsic matrix A for each camera i. Values shall be given in floating point precision as accurate as possible. 
 
+# The extrinsic camera parameters
+
 The extrinsic camera parameters R and t shall be specified according to a right-handed coordinate system. The upper left corner of an image shall be the origin for corresponding image/camera coordinates, i.e., the (0,0) coordinate, with all other corners of the image having non-negative coordinates. 
 
 The rotation matrix R(i) for i-th camera is represented as follows: 
@@ -18,6 +20,8 @@ The translation vector t(i) for i-th camera is represented as follows:
 | t_3(i) |
 
 The rotation matrix R and the translation vector t define the position and orientation of the corresponding camera with respect to the world coordinate system. The components of the rotation matrix R are function of the rotations about the three coordinate axes.
+
+# The intrinsic camera parameters
 
 The intrinsic matrix A(i) for i-th camera is represented as follows:
 
@@ -44,8 +48,9 @@ radial_distortion(i)
 •	Radial distortion centre is the same as the principal point.
 •	Tangential distortion coefficients have not been estimated, they are to be assumed zero.
 
+# Examplary camera parameters file
 
-Examplary camera parameter file
+Examplary camera parameters file
 
     param_v0
     1546.738242 0.000000 980.168232
