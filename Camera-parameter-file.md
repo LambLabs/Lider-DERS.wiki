@@ -6,7 +6,6 @@ The extrinsic camera parameters R and t shall be specified according to a right-
 The rotation matrix R(i) for i-th camera is represented as follows. 
 
 | r_11(i) | r_12(i) | r_13(i) |
-|---------|---------|---------|
 | r_21(i) | r_22(i) | r_23(i) |
 | r_31(i) | r_32(i) | r_33(i) |
 
