@@ -1,7 +1,7 @@
 General block diagram of the Lider-DERS algorithm is presented below.
 
     Input Views Image Set                           
-             +                                      
+             |                                      
              |                                      
              +--------------+                       
              |              |                       
